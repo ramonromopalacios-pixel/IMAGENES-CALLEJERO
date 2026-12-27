@@ -50,7 +50,7 @@
  {
   "titulo": "Avenida DE LA BAJAMAR",
   "tipo": 2,
-  "rotulo": "AVENIDA DE LA BAJAMAR",
+  "rotulo": "DE LA BAJAMAR",
   "archivo": "avenida-de-la-bajamar.svg",
   "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/avenida-de-la-bajamar.svg",
   "archivo_jpg_local": "avenida-de-la-bajamar.jpg"
@@ -202,7 +202,7 @@
  {
   "titulo": "Plaza ISAAC PERAL",
   "tipo": 2,
-  "rotulo": "PLAZA ISAAC PERAL",
+  "rotulo": "ISAAC PERAL",
   "archivo": "plaza-isaac-peral.svg",
   "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-isaac-peral.svg",
   "archivo_jpg_local": "plaza-isaac-peral.jpg"
@@ -282,7 +282,7 @@
  {
   "titulo": "Avenida MICAELA ARAMBURU",
   "tipo": 2,
-  "rotulo": "AVENIDA MICAELA ARAMBURU",
+  "rotulo": "MICAELA ARAMBURU",
   "archivo": "avenida-micaela-aramburu.svg",
   "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/avenida-micaela-aramburu.svg",
   "archivo_jpg_local": "avenida-micaela-aramburu.jpg"
@@ -386,7 +386,7 @@
  {
   "titulo": "Calle RIBERA DEL MARISCO",
   "tipo": 2,
-  "rotulo": "CALLE RIBERA DEL MARISCO",
+  "rotulo": "RIBERA DEL MARISCO",
   "archivo": "calle-ribera-del-marisco.svg",
   "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-ribera-del-marisco.svg",
   "archivo_jpg_local": "calle-ribera-del-marisco.jpg"
@@ -450,7 +450,7 @@
  {
   "titulo": "Calle VIRGEN DE LOS MILAGROS",
   "tipo": 2,
-  "rotulo": "CALLE VIRGEN DE LOS MILAGROS",
+  "rotulo": "VIRGEN DE LOS MILAGROS",
   "archivo": "calle-virgen-de-los-milagros.svg",
   "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-virgen-de-los-milagros.svg",
   "archivo_jpg_local": "calle-virgen-de-los-milagros.jpg"
