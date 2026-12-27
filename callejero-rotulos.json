@@ -1,0 +1,458 @@
+[
+ {
+  "titulo": "Calle AGUADO",
+  "tipo": 1,
+  "rotulo": "CALLE AGUADO",
+  "archivo": "calle-aguado.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-aguado.svg",
+  "archivo_jpg_local": "calle-aguado.jpg"
+ },
+ {
+  "titulo": "Plaza ALFONSO X EL SABIO",
+  "tipo": 1,
+  "rotulo": "PLAZA ALFONSO X EL SABIO",
+  "archivo": "plaza-alfonso-x-el-sabio.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-alfonso-x-el-sabio.svg",
+  "archivo_jpg_local": "plaza-alfonso-x-el-sabio.jpg"
+ },
+ {
+  "titulo": "Calle ANGEL MARIA DACARRETE",
+  "tipo": 1,
+  "rotulo": "CALLE ÁNGEL MARÍA DACARRETE",
+  "archivo": "calle-angel-maria-dacarrete.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-angel-maria-dacarrete.svg",
+  "archivo_jpg_local": "calle-angel-maria-dacarrete.jpg"
+ },
+ {
+  "titulo": "Plaza ANTONIO GONZALEZ SABIO",
+  "tipo": 3,
+  "rotulo": "PLAZA ANTONIO GONZÁLEZ SABIO",
+  "archivo": "plaza-antonio-gonzalez-sabio.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-antonio-gonzalez-sabio.svg",
+  "archivo_jpg_local": "plaza-antonio-gonzalez-sabio.jpg"
+ },
+ {
+  "titulo": "Plaza AVE MARIA",
+  "tipo": 1,
+  "rotulo": "PLAZA AVE MARÍA",
+  "archivo": "plaza-ave-maria.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-ave-maria.svg",
+  "archivo_jpg_local": "plaza-ave-maria.jpg"
+ },
+ {
+  "titulo": "Calle BABOR",
+  "tipo": 3,
+  "rotulo": "CALLE BABOR",
+  "archivo": "calle-babor.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-babor.svg",
+  "archivo_jpg_local": "calle-babor.jpg"
+ },
+ {
+  "titulo": "Avenida DE LA BAJAMAR",
+  "tipo": 2,
+  "rotulo": "AVENIDA DE LA BAJAMAR",
+  "archivo": "avenida-de-la-bajamar.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/avenida-de-la-bajamar.svg",
+  "archivo_jpg_local": "avenida-de-la-bajamar.jpg"
+ },
+ {
+  "titulo": "Plaza DE LA CARCEL",
+  "tipo": 1,
+  "rotulo": "PLAZA DE LA CÁRCEL",
+  "archivo": "plaza-de-la-carcel.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-de-la-carcel.svg",
+  "archivo_jpg_local": "plaza-de-la-carcel.jpg"
+ },
+ {
+  "titulo": "Calle CASTILLO DE SAN MARCOS",
+  "tipo": 1,
+  "rotulo": "CALLE CASTILLO DE SAN MARCOS",
+  "archivo": "calle-castillo-de-san-marcos.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-castillo-de-san-marcos.svg",
+  "archivo_jpg_local": "calle-castillo-de-san-marcos.jpg"
+ },
+ {
+  "titulo": "Calle CERVANTES",
+  "tipo": 1,
+  "rotulo": "CALLE CERVANTES",
+  "archivo": "calle-cervantes.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-cervantes.svg",
+  "archivo_jpg_local": "calle-cervantes.jpg"
+ },
+ {
+  "titulo": "Calle CHANCA",
+  "tipo": 1,
+  "rotulo": "CALLE CHANCA",
+  "archivo": "calle-chanca.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-chanca.svg",
+  "archivo_jpg_local": "calle-chanca.jpg"
+ },
+ {
+  "titulo": "Calle CIELO",
+  "tipo": 1,
+  "rotulo": "CALLE CIELO",
+  "archivo": "calle-cielo.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-cielo.svg",
+  "archivo_jpg_local": "calle-cielo.jpg"
+ },
+ {
+  "titulo": "Plaza CRISTOBAL COLON",
+  "tipo": 1,
+  "rotulo": "PLAZA CRISTÓBAL COLÓN",
+  "archivo": "plaza-cristobal-colon.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-cristobal-colon.svg",
+  "archivo_jpg_local": "plaza-cristobal-colon.jpg"
+ },
+ {
+  "titulo": "Calle CRUCES",
+  "tipo": 1,
+  "rotulo": "CALLE CRUCES",
+  "archivo": "calle-cruces.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-cruces.svg",
+  "archivo_jpg_local": "calle-cruces.jpg"
+ },
+ {
+  "titulo": "Calle DESCALZOS",
+  "tipo": 1,
+  "rotulo": "CALLE DESCALZOS",
+  "archivo": "calle-descalzos.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-descalzos.svg",
+  "archivo_jpg_local": "calle-descalzos.jpg"
+ },
+ {
+  "titulo": "Calle DIEGO NIÑO",
+  "tipo": 1,
+  "rotulo": "CALLE DIEGO NIÑO",
+  "archivo": "calle-diego-nino.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-diego-nino.svg",
+  "archivo_jpg_local": "calle-diego-nino.jpg"
+ },
+ {
+  "titulo": "Calle DR. MUÑOZ SECA",
+  "tipo": 1,
+  "rotulo": "CALLE DR. MUÑOZ SECA",
+  "archivo": "calle-dr-munoz-seca.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-dr-munoz-seca.svg",
+  "archivo_jpg_local": "calle-dr-munoz-seca.jpg"
+ },
+ {
+  "titulo": "Plaza DE ESPAÑA",
+  "tipo": 1,
+  "rotulo": "PLAZA DE ESPAÑA",
+  "archivo": "plaza-de-espana.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-de-espana.svg",
+  "archivo_jpg_local": "plaza-de-espana.jpg"
+ },
+ {
+  "titulo": "Calle ESPELETE",
+  "tipo": 1,
+  "rotulo": "CALLE ESPELETE",
+  "archivo": "calle-espelete.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-espelete.svg",
+  "archivo_jpg_local": "calle-espelete.jpg"
+ },
+ {
+  "titulo": "Calle FEDERICO RUBIO",
+  "tipo": 1,
+  "rotulo": "CALLE FEDERICO RUBIO",
+  "archivo": "calle-federico-rubio.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-federico-rubio.svg",
+  "archivo_jpg_local": "calle-federico-rubio.jpg"
+ },
+ {
+  "titulo": "Calle FERNAN CABALLERO",
+  "tipo": 1,
+  "rotulo": "CALLE FERNÁN CABALLERO",
+  "archivo": "calle-fernan-caballero.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-fernan-caballero.svg",
+  "archivo_jpg_local": "calle-fernan-caballero.jpg"
+ },
+ {
+  "titulo": "Calle GANADO",
+  "tipo": 1,
+  "rotulo": "CALLE GANADO",
+  "archivo": "calle-ganado.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-ganado.svg",
+  "archivo_jpg_local": "calle-ganado.jpg"
+ },
+ {
+  "titulo": "Calle GATONA",
+  "tipo": 1,
+  "rotulo": "CALLE GATONA",
+  "archivo": "calle-gatona.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-gatona.svg",
+  "archivo_jpg_local": "calle-gatona.jpg"
+ },
+ {
+  "titulo": "Calle HERMANDAD DE LA BORRIQUITA",
+  "tipo": 3,
+  "rotulo": "CALLE HERMANDAD DE LA BORRIQUITA",
+  "archivo": "calle-hermandad-de-la-borriquita.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-hermandad-de-la-borriquita.svg",
+  "archivo_jpg_local": "calle-hermandad-de-la-borriquita.jpg"
+ },
+ {
+  "titulo": "Plaza DE LA HERRERIA",
+  "tipo": 1,
+  "rotulo": "PLAZA DE LA HERRERÍA",
+  "archivo": "plaza-de-la-herreria.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-de-la-herreria.svg",
+  "archivo_jpg_local": "plaza-de-la-herreria.jpg"
+ },
+ {
+  "titulo": "Plaza ISAAC PERAL",
+  "tipo": 2,
+  "rotulo": "PLAZA ISAAC PERAL",
+  "archivo": "plaza-isaac-peral.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-isaac-peral.svg",
+  "archivo_jpg_local": "plaza-isaac-peral.jpg"
+ },
+ {
+  "titulo": "Calle JAVIER DE BURGOS",
+  "tipo": 1,
+  "rotulo": "CALLE JAVIER DE BURGOS",
+  "archivo": "calle-javier-de-burgos.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-javier-de-burgos.svg",
+  "archivo_jpg_local": "calle-javier-de-burgos.jpg"
+ },
+ {
+  "titulo": "Plaza DE LOS JAZMINES",
+  "tipo": 3,
+  "rotulo": "PLAZA DE LOS JAZMINES",
+  "archivo": "plaza-de-los-jazmines.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-de-los-jazmines.svg",
+  "archivo_jpg_local": "plaza-de-los-jazmines.jpg"
+ },
+ {
+  "titulo": "Calle JESUS DE LOS MILAGROS",
+  "tipo": 1,
+  "rotulo": "CALLE JESÚS DE LOS MILAGROS",
+  "archivo": "calle-jesus-de-los-milagros.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-jesus-de-los-milagros.svg",
+  "archivo_jpg_local": "calle-jesus-de-los-milagros.jpg"
+ },
+ {
+  "titulo": "Plaza JOSE LUCAS MORILLO",
+  "tipo": 3,
+  "rotulo": "PLAZA JOSÉ LUCAS MORILLO",
+  "archivo": "plaza-jose-lucas-morillo.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-jose-lucas-morillo.svg",
+  "archivo_jpg_local": "plaza-jose-lucas-morillo.jpg"
+ },
+ {
+  "titulo": "Plaza JUAN DE LA COSA",
+  "tipo": 1,
+  "rotulo": "PLAZA JUAN DE LA COSA",
+  "archivo": "plaza-juan-de-la-cosa.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-juan-de-la-cosa.svg",
+  "archivo_jpg_local": "plaza-juan-de-la-cosa.jpg"
+ },
+ {
+  "titulo": "Plaza JUAN GAVALA",
+  "tipo": 3,
+  "rotulo": "PLAZA JUAN GAVALA",
+  "archivo": "plaza-juan-gavala.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-juan-gavala.svg",
+  "archivo_jpg_local": "plaza-juan-gavala.jpg"
+ },
+ {
+  "titulo": "Calle LUNA",
+  "tipo": 1,
+  "rotulo": "CALLE DE LUNA",
+  "archivo": "calle-luna.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-luna.svg",
+  "archivo_jpg_local": "calle-luna.jpg"
+ },
+ {
+  "titulo": "Calle MAESTRO DIEGO VENERONI",
+  "tipo": 3,
+  "rotulo": "CALLE MAESTRO DIEGO VENERONI",
+  "archivo": "calle-maestro-diego-veneroni.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-maestro-diego-veneroni.svg",
+  "archivo_jpg_local": "calle-maestro-diego-veneroni.jpg"
+ },
+ {
+  "titulo": "Calle MELEROS",
+  "tipo": 1,
+  "rotulo": "CALLE MELEROS",
+  "archivo": "calle-meleros.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-meleros.svg",
+  "archivo_jpg_local": "calle-meleros.jpg"
+ },
+ {
+  "titulo": "Avenida MICAELA ARAMBURU",
+  "tipo": 2,
+  "rotulo": "AVENIDA MICAELA ARAMBURU",
+  "archivo": "avenida-micaela-aramburu.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/avenida-micaela-aramburu.svg",
+  "archivo_jpg_local": "avenida-micaela-aramburu.jpg"
+ },
+ {
+  "titulo": "Calle LOS MOROS",
+  "tipo": 1,
+  "rotulo": "CALLE LOS MOROS",
+  "archivo": "calle-los-moros.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-los-moros.svg",
+  "archivo_jpg_local": "calle-los-moros.jpg"
+ },
+ {
+  "titulo": "Calle NIÑO DEL MATADERO",
+  "tipo": 3,
+  "rotulo": "CALLE NIÑO DEL MATADERO",
+  "archivo": "calle-nino-del-matadero.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-nino-del-matadero.svg",
+  "archivo_jpg_local": "calle-nino-del-matadero.jpg"
+ },
+ {
+  "titulo": "Calle PAGADOR",
+  "tipo": 1,
+  "rotulo": "CALLE PAGADOR",
+  "archivo": "calle-pagador.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-pagador.svg",
+  "archivo_jpg_local": "calle-pagador.jpg"
+ },
+ {
+  "titulo": "Calle PALACIOS",
+  "tipo": 1,
+  "rotulo": "CALLE PALACIOS",
+  "archivo": "calle-palacios.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-palacios.svg",
+  "archivo_jpg_local": "calle-palacios.jpg"
+ },
+ {
+  "titulo": "Calle LA PALMA",
+  "tipo": 1,
+  "rotulo": "CALLE LA PALMA",
+  "archivo": "calle-la-palma.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-la-palma.svg",
+  "archivo_jpg_local": "calle-la-palma.jpg"
+ },
+ {
+  "titulo": "Plaza PEDRO EL DE LOS MAJARAS",
+  "tipo": 1,
+  "rotulo": "PLAZA PEDRO EL DE LOS MAJARAS",
+  "archivo": "plaza-pedro-el-de-los-majaras.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-pedro-el-de-los-majaras.svg",
+  "archivo_jpg_local": "plaza-pedro-el-de-los-majaras.jpg"
+ },
+ {
+  "titulo": "Calle PEDRO MUÑOZ SECA",
+  "tipo": 1,
+  "rotulo": "CALLE PEDRO MUÑOZ SECA",
+  "archivo": "calle-pedro-munoz-seca.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-pedro-munoz-seca.svg",
+  "archivo_jpg_local": "calle-pedro-munoz-seca.jpg"
+ },
+ {
+  "titulo": "Calle LA PLACILLA",
+  "tipo": 1,
+  "rotulo": "CALLE LA PLACILLA",
+  "archivo": "calle-la-placilla.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-la-placilla.svg",
+  "archivo_jpg_local": "calle-la-placilla.jpg"
+ },
+ {
+  "titulo": "Plaza DEL POLVORISTA",
+  "tipo": 1,
+  "rotulo": "PLAZA DEL POLVORISTA",
+  "archivo": "plaza-del-polvorista.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/plaza-del-polvorista.svg",
+  "archivo_jpg_local": "plaza-del-polvorista.jpg"
+ },
+ {
+  "titulo": "Calle POSTIGO",
+  "tipo": 1,
+  "rotulo": "CALLE POSTIGO",
+  "archivo": "calle-postigo.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-postigo.svg",
+  "archivo_jpg_local": "calle-postigo.jpg"
+ },
+ {
+  "titulo": "Calle PUERTO ESCONDIDO",
+  "tipo": 3,
+  "rotulo": "CALLE PUERTO ESCONDIDO",
+  "archivo": "calle-puerto-escondido.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-puerto-escondido.svg",
+  "archivo_jpg_local": "calle-puerto-escondido.jpg"
+ },
+ {
+  "titulo": "Calle RAFAEL TABOADA",
+  "tipo": 3,
+  "rotulo": "CALLE RAFAEL TABOADA",
+  "archivo": "calle-rafael-taboada.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-rafael-taboada.svg",
+  "archivo_jpg_local": "calle-rafael-taboada.jpg"
+ },
+ {
+  "titulo": "Calle RIBERA DEL MARISCO",
+  "tipo": 2,
+  "rotulo": "CALLE RIBERA DEL MARISCO",
+  "archivo": "calle-ribera-del-marisco.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-ribera-del-marisco.svg",
+  "archivo_jpg_local": "calle-ribera-del-marisco.jpg"
+ },
+ {
+  "titulo": "Calle RICARDO ALCON",
+  "tipo": 3,
+  "rotulo": "CALLE RICARDO ALCÓN",
+  "archivo": "calle-ricardo-alcon.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-ricardo-alcon.svg",
+  "archivo_jpg_local": "calle-ricardo-alcon.jpg"
+ },
+ {
+  "titulo": "Calle ROTONDA DE LA PUNTILLA",
+  "tipo": 3,
+  "rotulo": "CALLE ROTONDA DE LA PUNTILLA",
+  "archivo": "calle-rotonda-de-la-puntilla.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-rotonda-de-la-puntilla.svg",
+  "archivo_jpg_local": "calle-rotonda-de-la-puntilla.jpg"
+ },
+ {
+  "titulo": "Calle SAN BARTOLOME",
+  "tipo": 1,
+  "rotulo": "CALLE SAN BARTOLOMÉ",
+  "archivo": "calle-san-bartolome.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-san-bartolome.svg",
+  "archivo_jpg_local": "calle-san-bartolome.jpg"
+ },
+ {
+  "titulo": "Calle SAN FRANCISCO",
+  "tipo": 1,
+  "rotulo": "CALLE SAN FRANCISCO",
+  "archivo": "calle-san-francisco.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-san-francisco.svg",
+  "archivo_jpg_local": "calle-san-francisco.jpg"
+ },
+ {
+  "titulo": "Calle SANTA CLARA",
+  "tipo": 1,
+  "rotulo": "CALLE SANTA CLARA",
+  "archivo": "calle-santa-clara.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-santa-clara.svg",
+  "archivo_jpg_local": "calle-santa-clara.jpg"
+ },
+ {
+  "titulo": "Calle SANTA LUCIA",
+  "tipo": 1,
+  "rotulo": "CALLE SANTA LUCÍA",
+  "archivo": "calle-santa-lucia.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-santa-lucia.svg",
+  "archivo_jpg_local": "calle-santa-lucia.jpg"
+ },
+ {
+  "titulo": "Calle SANTO DOMINGO",
+  "tipo": 1,
+  "rotulo": "CALLE SANTO DOMINGO",
+  "archivo": "calle-santo-domingo.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-santo-domingo.svg",
+  "archivo_jpg_local": "calle-santo-domingo.jpg"
+ },
+ {
+  "titulo": "Calle VIRGEN DE LOS MILAGROS",
+  "tipo": 2,
+  "rotulo": "CALLE VIRGEN DE LOS MILAGROS",
+  "archivo": "calle-virgen-de-los-milagros.svg",
+  "url": "https://ramonromopalacios-pixel.github.io/IMAGENES-CALLEJERO/calle-virgen-de-los-milagros.svg",
+  "archivo_jpg_local": "calle-virgen-de-los-milagros.jpg"
+ }
+]
